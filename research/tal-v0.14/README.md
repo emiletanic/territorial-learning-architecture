@@ -6,7 +6,14 @@
 
 *Apprentissage par simulation (Game Learning), capital cognitif territorial, méta-apprentissage et organisation collective : une étude exploratoire du projet Martinique Territoire Intelligent.*
 
-**Statut / Status:** présentation publique du manuscrit de recherche exploratoire. Les fichiers PDF et les archives de reproductibilité restent à joindre à une GitHub Release dédiée ; cette page ne constitue pas encore le dépôt complet du manuscrit. / Public research overview; the manuscript PDF and reproducibility archives are pending release-asset upload. Not peer reviewed.
+**Statut / Status:** prépublication scientifique publiée sur GitHub, non évaluée par les pairs. / Scientific preprint published on GitHub, not peer reviewed.
+
+## Téléchargements / Downloads
+
+- [Publication TAL–MTI V0.14](https://github.com/emiletanic/territorial-learning-architecture/releases/tag/tal-v0.14)
+- [Manuscrit scientifique — PDF](https://github.com/emiletanic/territorial-learning-architecture/releases/download/tal-v0.14/TAL_MTI_article_scientifique_V014.pdf)
+- [Manuel utilisateur — PDF](https://github.com/emiletanic/territorial-learning-architecture/releases/download/tal-v0.14/TAL_V014_annexe_manuel_utilisateur.pdf)
+- [Matériel scientifique complémentaire intégral — ZIP](https://github.com/emiletanic/territorial-learning-architecture/releases/download/tal-v0.14/TAL_MTI_materiel_supplementaire_V014.zip)
 
 ## Résumé du manuscrit
 
@@ -32,9 +39,9 @@ This paper studies Territorial Autonomous Learning (TAL), inspired by the Martin
 
 S12 comprend 400 mondes d'entraînement, 400 de validation et 4 000 de test (800 par régime). Les réplications historiques sur vingt ans portent sur 80 nouveaux mondes par régime ; les contrôles ciblés à 800 jeux ou histoires ne sont pas des réplications complètes de trajectoires. Les mondes, trajectoires et relevés ne sont pas interchangeables. Les résultats négatifs sont conservés.
 
-## Fichiers prévus pour la publication / Release manifest
+## Fichiers et empreintes / Release manifest
 
-Tag prévu / intended tag: `tal-v0.14`. Les empreintes SHA-256 ci-dessous correspondent aux fichiers préparés, non encore téléversés.
+Tag: `tal-v0.14`. Les trois fichiers liés ci-dessus sont publiés. Les autres empreintes correspondent aux fichiers de travail préparés, non distribués séparément dans cette release. / The three linked files are published; the other checksums describe prepared working files not separately attached to this release.
 
 | Fichier | SHA-256 |
 |---|---|
