@@ -4,6 +4,8 @@
 
 ### An open research architecture for AI-assisted territorial learning
 
+*Un programme de recherche ouvert sur l'intelligence artificielle, la planification urbaine et l'apprentissage territorial.*
+
 > **A learning territory should know what it has already learned, recognize what it does not know, choose how to learn it, and reuse experience without erasing contextual differences.**
 
 TLA is a socio-technical architecture for AI-assisted territorial governance and problem solving. It originated in the *Martinique Territoire Intelligent* work and is now proposed as an open research architecture that can be discussed, implemented and tested in other contexts.
@@ -55,16 +57,35 @@ TLA proposes design rules and an architecture. It does **not** currently claim t
 
 The purpose of this repository is to make the architecture explicit enough to be criticized, implemented in different ways, and tested.
 
-## TAL–MTI — experimental research
+## Publications scientifiques / Research papers
 
-- [TAL–MTI V0.14 — bilingual abstract, reading guide and release manifest](research/tal-v0.14/README.md) (30 November 2026; scientific preprint, not peer reviewed).
-- [Download manuscript, user manual and full reproducibility materials](https://github.com/emiletanic/territorial-learning-architecture/releases/tag/tal-v0.14).
+**Artificial Intelligence (AI) · Urban Planning · Spatial Planning · Territorial Intelligence**
 
-## Research paper
+*Intelligence artificielle · Planification urbaine · Aménagement du territoire · Intelligence territoriale*
 
-The complete English paper is available in Markdown:
+Les textes intégraux disponibles sont accessibles directement ci-dessous. / Full texts currently available are linked below. Translations not yet published are explicitly identified.
 
-- [TLA — Territorial Learning Architecture](docs/TLA.md)
+| Publication | Français | English |
+|---|---|---|
+| **TLA 1** — Architecture d'apprentissage territorial / Territorial Learning Architecture (September 2026) | Traduction intégrale à publier | [Read full article](docs/TLA.md) · [PDF](docs/TLA_Territorial_Learning_Architecture_EN_v2a.pdf) |
+| **TLA 2** — Du routage des preuves à l'apprentissage territorial collectif / From Evidence Routing to Collective Territorial Learning (October 2026) | [Lire l'article](tla2/TLA2_Article_FR.md) · [PDF](tla2/TLA2_Article_FR.pdf) | [Read full article](tla2/TLA2_Article_EN.md) · [PDF](tla2/TLA2_Article_EN.pdf) |
+| **TAL–MTI V0.14** — Et si un territoire apprenait à devenir plus intelligent ? / What if a Territory Learned to Become More Intelligent? (November 2026) | [Manuscrit intégral PDF](https://github.com/emiletanic/territorial-learning-architecture/releases/download/tal-v0.14/TAL_MTI_article_scientifique_V014.pdf) | Traduction intégrale à publier / Full translation not yet published |
+
+- [TLA 2 — dossier bilingue / bilingual publication package](tla2/README.md)
+- [TAL–MTI V0.14 — résumés bilingues, guide de lecture / bilingual abstracts, reading guide](research/tal-v0.14/README.md)
+- [TAL–MTI V0.14 — manuel et données de reproductibilité / manual and reproducibility materials](https://github.com/emiletanic/territorial-learning-architecture/releases/tag/tal-v0.14)
+
+**Statut scientifique / Research status:** travaux exploratoires et propositions d'architecture, sans validation empirique complète. / Exploratory research and architecture proposals, without full empirical validation.
+
+**Politique documentaire / Publication policy:** target French and English full-text Markdown and PDF, bilingual keywords and translated figures, with reproducibility materials where applicable. Les documents déjà archivés restent inchangés ; les traductions et compléments sont identifiés séparément. / Archived documents remain unchanged; translations and additions are identified separately.
+
+### Thématiques de recherche / Research keywords
+
+Artificial Intelligence; Urban Planning; Spatial Planning; Territorial Intelligence; Collective Intelligence; Territorial Governance; Simulation-Based Learning; Game Learning; Meta-Learning; World Models; Cognitive Capital; Knowledge Management; Monte Carlo Simulation; Decision Support; Regional Development; Island Development.
+
+Intelligence artificielle ; planification urbaine ; aménagement du territoire ; intelligence territoriale ; intelligence collective ; gouvernance territoriale ; apprentissage par simulation ; apprentissage par le jeu ; méta-apprentissage ; modèles du monde ; capital cognitif ; gestion des connaissances ; simulation de Monte-Carlo ; aide à la décision ; développement régional ; développement insulaire.
+
+## Research documentation / Documentation scientifique
 
 Focused documents:
 
