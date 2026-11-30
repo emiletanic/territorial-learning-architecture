@@ -19,7 +19,7 @@ AER and CAER rely on three complementary memories: an **Evidence Memory**, a **C
 
 TLA does not claim to provide an optimal algorithm, guarantee causal transportability, or already demonstrate a performance gain. It proposes an open research architecture that is precise enough to be discussed and implemented in different ways. Martinique is the initial design context for the framework.
 
-**Keywords:** artificial intelligence; territorial governance; organizational learning; uncertainty; RAG; compiled knowledge; experiential memory; contextual reuse; human expertise; experimentation.
+**Keywords:** artificial intelligence; urban planning; spatial planning; territorial governance; organizational learning; uncertainty; RAG; compiled knowledge; experiential memory; contextual reuse; human expertise; experimentation.
 
 ## 1. Introduction and origin of the approach
 
