@@ -57,7 +57,8 @@ The purpose of this repository is to make the architecture explicit enough to be
 
 ## TAL–MTI — experimental research
 
-- [TAL–MTI V0.14 — bilingual abstract, reading guide and release manifest](research/tal-v0.14/README.md) (30 November 2026; manuscript and reproducibility assets pending upload).
+- [TAL–MTI V0.14 — bilingual abstract, reading guide and release manifest](research/tal-v0.14/README.md) (30 November 2026; scientific preprint, not peer reviewed).
+- [Download manuscript, user manual and full reproducibility materials](https://github.com/emiletanic/territorial-learning-architecture/releases/tag/tal-v0.14).
 
 ## Research paper
 
