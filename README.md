@@ -67,7 +67,7 @@ Les textes intégraux disponibles sont accessibles directement ci-dessous. / Ful
 
 | Publication | Français | English |
 |---|---|---|
-| **TLA 1** — Architecture d'apprentissage territorial / Territorial Learning Architecture (September 2026) | Traduction intégrale à publier | [Read full article](docs/TLA.md) · [PDF](docs/TLA_Territorial_Learning_Architecture_EN_v2a.pdf) |
+| **TLA 1** — Architecture d'apprentissage territorial / Territorial Learning Architecture (September 2026) | [Lire l'article intégral](docs/TLA_FR.md) (traduction à relire) | [Read full article](docs/TLA.md) · [PDF](docs/TLA_Territorial_Learning_Architecture_EN_v2a.pdf) |
 | **TLA 2** — Du routage des preuves à l'apprentissage territorial collectif / From Evidence Routing to Collective Territorial Learning (October 2026) | [Lire l'article](tla2/TLA2_Article_FR.md) · [PDF](tla2/TLA2_Article_FR.pdf) | [Read full article](tla2/TLA2_Article_EN.md) · [PDF](tla2/TLA2_Article_EN.pdf) |
 | **TAL–MTI V0.14** — Et si un territoire apprenait à devenir plus intelligent ? / What if a Territory Learned to Become More Intelligent? (November 2026) | [Manuscrit intégral PDF](https://github.com/emiletanic/territorial-learning-architecture/releases/download/tal-v0.14/TAL_MTI_article_scientifique_V014.pdf) | Traduction intégrale à publier / Full translation not yet published |
 
