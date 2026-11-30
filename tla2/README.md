@@ -34,3 +34,8 @@ pandoc TLA2_Article_EN.md --pdf-engine=xelatex -o TLA2_Article_EN.pdf
 ## Status
 
 The author validated both language versions. This is a **staging branch**: linked article and image files must be uploaded before merging into `main`.
+## Mots-clés / Keywords
+
+Artificial intelligence; urban planning; spatial planning; territorial intelligence; collective intelligence; territorial learning; adaptive evidence routing; context-aware experience reuse; Monte Carlo simulation.
+
+Intelligence artificielle ; planification urbaine ; aménagement du territoire ; intelligence territoriale ; intelligence collective ; apprentissage territorial ; routage adaptatif des preuves ; réutilisation contextualisée des expériences ; simulation de Monte-Carlo.
