@@ -55,6 +55,10 @@ TLA proposes design rules and an architecture. It does **not** currently claim t
 
 The purpose of this repository is to make the architecture explicit enough to be criticized, implemented in different ways, and tested.
 
+## TAL–MTI — experimental research
+
+- [TAL–MTI V0.14 — bilingual abstract, reading guide and release manifest](research/tal-v0.14/README.md) (30 November 2026; manuscript and reproducibility assets pending upload).
+
 ## Research paper
 
 The complete English paper is available in Markdown:
