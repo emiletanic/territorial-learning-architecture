@@ -12,6 +12,8 @@ repository-code: "https://github.com/emiletanic/territorial-learning-architectur
 abstract: "TLA is an open research architecture for AI-assisted territorial learning, centered on Adaptive Evidence Routing (AER), Context-Aware Experience Reuse (CAER), and three complementary organizational memories."
 keywords:
   - artificial intelligence
+  - urban planning
+  - spatial planning
   - territorial governance
   - Adaptive Evidence Routing
   - Context-Aware Experience Reuse
