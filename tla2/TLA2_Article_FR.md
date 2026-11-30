@@ -17,6 +17,7 @@ header-includes:
   - \usepackage{placeins}
   - \usepackage{array}
   - \setlength{\emergencystretch}{3em}
+keywords: [intelligence artificielle, planification urbaine, aménagement du territoire, intelligence territoriale, intelligence collective, apprentissage territorial, simulation de Monte-Carlo]
 ---
 
 **Cadre de référence :** Émile Tanic, *Et si l’IA pouvait rendre un territoire plus intelligent ? La Martinique comme territoire apprenant à l’âge de l’intelligence artificielle*, 2026, édition publiée et accessible sur [Amazon.fr](https://www.amazon.fr/dp/B0HLHC1MT2) (ASIN B0HLHC1MT2). **Point de départ scientifique :** *TLA — Territorial Learning Architecture: An AI-Assisted Learning Architecture for Territories*, version anglaise EN_v2a, DOI : [10.5281/zenodo.22923636](https://doi.org/10.5281/zenodo.22923636).
