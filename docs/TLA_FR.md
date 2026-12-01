@@ -11,7 +11,7 @@
 Version française — traduction de l'article anglais de septembre 2026  
 Architecture de recherche ouverte / article de position destiné à GitHub
 
-*Traduction assistée par IA, publiée le 30 novembre 2026 ; la version anglaise de référence reste accessible [ici](TLA.md). La traduction n'a pas encore fait l'objet d'une relecture finale par l'auteur.*
+*Traduction assistée par IA, publiée le 30 novembre 2026 ; la version anglaise de référence reste accessible [ici](TLA.md). L’édition française au format PDF a été relue et validée par l’auteur le 1er décembre 2026.*
 
 ## Résumé
 
