@@ -1,6 +1,6 @@
 # What if a territory learned to become more intelligent?
 
-[Édition française intégrale](TAL_MTI_Article_V014_FR.md) · [English PDF](TAL_MTI_article_scientifique_V014_EN.pdf) · [Research overview](../README.md)
+[Édition française intégrale](TAL_MTI_Article_V014_FR.md) · [English PDF](https://github.com/emiletanic/territorial-learning-architecture/releases/download/tal-v0.14/TAL_MTI_article_scientifique_V014_EN_final.pdf) · [Research overview](README.md)
 
 ### Simulation-based learning (Game Learning), territorial cognitive capital, meta-learning and collective organization: an exploratory study of the Martinique Territoire Intelligent project
 
