@@ -11,7 +11,8 @@
 ## Téléchargements / Downloads
 
 - [Publication TAL–MTI V0.14](https://github.com/emiletanic/territorial-learning-architecture/releases/tag/tal-v0.14)
-- [Manuscrit scientifique — PDF](https://github.com/emiletanic/territorial-learning-architecture/releases/download/tal-v0.14/TAL_MTI_article_scientifique_V014.pdf)
+- [Manuscrit scientifique français — PDF](https://github.com/emiletanic/territorial-learning-architecture/releases/download/tal-v0.14/TAL_MTI_article_scientifique_V014.pdf)
+- [English full manuscript — PDF](https://github.com/emiletanic/territorial-learning-architecture/releases/download/tal-v0.14/TAL_MTI_article_scientifique_V014_EN_final.pdf)
 - [Manuel utilisateur — PDF](https://github.com/emiletanic/territorial-learning-architecture/releases/download/tal-v0.14/TAL_V014_annexe_manuel_utilisateur.pdf)
 - [Matériel scientifique complémentaire intégral — ZIP](https://github.com/emiletanic/territorial-learning-architecture/releases/download/tal-v0.14/TAL_MTI_materiel_supplementaire_V014.zip)
 
@@ -27,7 +28,7 @@ This paper studies Territorial Autonomous Learning (TAL), inspired by the Martin
 
 **Mots-clés :** intelligence artificielle ; planification urbaine ; aménagement du territoire ; intelligence territoriale ; apprentissage par simulation ; modèles du monde ; capital cognitif ; transfert ; méta-apprentissage ; gestion des connaissances ; Monte-Carlo ; développement insulaire.
 
-**Langues / Languages:** manuscrit intégral français et résumés bilingues ; traduction intégrale anglaise et éditions Markdown non encore publiées. / Full French manuscript and bilingual abstracts; full English translation and Markdown editions not yet published.
+**Langues / Languages:** manuscrits intégraux français et anglais en PDF, résumés bilingues. Traduction anglaise assistée par IA, à relire par l'auteur ; certains libellés graphiques originaux restent en français avec des clés de lecture anglaises. Éditions Markdown intégrales et manuel anglais non encore publiés. / Full French and English manuscripts in PDF, bilingual abstracts. AI-assisted English translation pending author review; some original French figure labels remain with English reading keys. Full-text Markdown editions and English manual not yet published.
 
 ## Guide de lecture / Reading guide
 
@@ -45,11 +46,12 @@ S12 comprend 400 mondes d'entraînement, 400 de validation et 4 000 de test (800
 
 ## Fichiers et empreintes / Release manifest
 
-Tag: `tal-v0.14`. Les trois fichiers liés ci-dessus sont publiés. Les autres empreintes correspondent aux fichiers de travail préparés, non distribués séparément dans cette release. / The three linked files are published; the other checksums describe prepared working files not separately attached to this release.
+Tag: `tal-v0.14`. Les quatre fichiers liés ci-dessus sont publiés. Les autres empreintes correspondent aux fichiers de travail préparés, non distribués séparément dans cette release. / The four linked files are published; the other checksums describe prepared working files not separately attached to this release.
 
 | Fichier | SHA-256 |
 |---|---|
 | TAL_MTI_article_scientifique_V014.pdf | `90170beef8b0ca7412207a58e776c0d4e31a5adc1c19d66c7edf6f2c681c4f6d` |
+| TAL_MTI_article_scientifique_V014_EN_final.pdf | `108d9d1f4dfaac13a43992a49dea9bba6a76cfe796dc6473de894800e94caeaf` |
 | TAL_MTI_article_scientifique_V014.docx | `edeaedab368d52f1f4ab52aedec8a5d95b960d146d694561ad9a41ca83434e72` |
 | TAL_V014_annexe_manuel_utilisateur.pdf | `3142a32158041e027f1ddd71e673d61fe919c2ed188c2fe426fa085fab347eb3` |
 | TAL_V014_annexe_manuel_utilisateur.docx | `aa91180153da0ab644d84304eeca958bc50e90830472d2b62c9dbd5bac08b85b` |
