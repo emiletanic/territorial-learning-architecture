@@ -1,5 +1,7 @@
 # TLA — Architecture d'apprentissage territorial
 
+[PDF français](TLA_Territorial_Learning_Architecture_FR_final.pdf) · [English full text](TLA.md) · [English PDF](TLA_Territorial_Learning_Architecture_EN_v2a.pdf)
+
 ## Une architecture d'apprentissage assisté par l'IA pour les territoires
 
 ### Routage adaptatif des preuves (AER) et réutilisation contextualisée des expériences (CAER)
