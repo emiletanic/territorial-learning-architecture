@@ -113,6 +113,8 @@ Open questions are tracked as GitHub Issues.
 
 ## Citation
 
+**Author / Auteur:** Émile Tanic — [ORCID 0009-0005-0907-2187](https://orcid.org/0009-0005-0907-2187).
+
 A machine-readable citation is provided in [CITATION.cff](CITATION.cff).
 
 Suggested citation:
